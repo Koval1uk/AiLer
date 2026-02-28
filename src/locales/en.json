@@ -1,0 +1,85 @@
+{
+  "app": {
+    "title": "AiLer",
+    "subtitle": "AI-Powered Learning Dashboard",
+    "description": "Upload your documents and generate AI-powered study tools.",
+    "badge": "AI-Powered Study Tools"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "upload": "Upload",
+    "signOut": "Sign Out"
+  },
+  "upload": {
+    "title": "Upload Document",
+    "description": "Upload a PDF, DOCX, or PPTX file (max 10MB)",
+    "dragDrop": "Drag and drop your file here, or click to browse",
+    "supportedFormats": "Supported formats: PDF, DOCX, PPTX",
+    "uploading": "Processing...",
+    "success": "File uploaded successfully!",
+    "wordCount": "Word count",
+    "charCount": "Character count",
+    "fileName": "File name"
+  },
+  "dashboard": {
+    "title": "Study Tools",
+    "selectTool": "Select a study tool to get started",
+    "noDocument": "Please upload a document first.",
+    "goToUpload": "Upload a Document"
+  },
+  "tools": {
+    "notes": "Smart Notes",
+    "notesDesc": "AI-generated structured study notes",
+    "quiz": "Funny Quiz",
+    "quizDesc": "5 multiple-choice questions with humorous answers",
+    "flashcards": "Flashcards",
+    "flashcardsDesc": "20 key concept-definition pairs",
+    "tutor": "Socratic Tutor",
+    "tutorDesc": "Ask questions — get guided, not answered"
+  },
+  "quiz": {
+    "title": "Funny Quiz",
+    "question": "Question",
+    "of": "of",
+    "score": "Your Score",
+    "correct": "Correct!",
+    "wrong": "Not quite!",
+    "next": "Next Question",
+    "finish": "See Results",
+    "restart": "Try Again",
+    "retryWrong": "Retry Missed",
+    "explanation": "Explanation"
+  },
+  "flashcards": {
+    "title": "Flashcards",
+    "flip": "Click to flip",
+    "front": "Front",
+    "back": "Back",
+    "swipeHint": "Swipe or use arrows to navigate",
+    "card": "Card",
+    "of": "of",
+    "prev": "Previous",
+    "next": "Next",
+    "export": "Export to CSV"
+  },
+  "notes": {
+    "title": "Smart Study Notes",
+    "description": "AI-generated notes from your document",
+    "copy": "Copy",
+    "copied": "Copied!",
+    "regenerate": "Regenerate"
+  },
+  "tutor": {
+    "title": "Socratic Tutor",
+    "placeholder": "Ask a question about the document...",
+    "send": "Send",
+    "thinking": "Thinking..."
+  },
+  "common": {
+    "generate": "Generate",
+    "generating": "Generating...",
+    "loading": "Loading...",
+    "error": "Something went wrong. Please try again.",
+    "back": "Back"
+  }
+}

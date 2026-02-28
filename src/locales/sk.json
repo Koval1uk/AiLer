@@ -1,0 +1,85 @@
+{
+  "app": {
+    "title": "AiLer",
+    "subtitle": "Inteligentný študijný panel",
+    "description": "Nahrajte dokumenty a vytvorte AI študijné nástroje.",
+    "badge": "AI študijné nástroje"
+  },
+  "nav": {
+    "dashboard": "Prehľad",
+    "upload": "Nahrať",
+    "signOut": "Odhlásiť sa"
+  },
+  "upload": {
+    "title": "Nahrať dokument",
+    "description": "Nahrajte PDF, DOCX alebo PPTX súbor (max 10MB)",
+    "dragDrop": "Presuňte súbor sem alebo kliknite na prehliadanie",
+    "supportedFormats": "Podporované formáty: PDF, DOCX, PPTX",
+    "uploading": "Spracovanie...",
+    "success": "Súbor bol úspešne nahraný!",
+    "wordCount": "Počet slov",
+    "charCount": "Počet znakov",
+    "fileName": "Názov súboru"
+  },
+  "dashboard": {
+    "title": "Študijné nástroje",
+    "selectTool": "Vyberte študijný nástroj",
+    "noDocument": "Najprv nahrajte dokument.",
+    "goToUpload": "Nahrať dokument"
+  },
+  "tools": {
+    "notes": "Inteligentné poznámky",
+    "notesDesc": "AI-generované štruktúrované študijné poznámky",
+    "quiz": "Zábavný kvíz",
+    "quizDesc": "5 otázok s vtipnými odpoveďami",
+    "flashcards": "Kartičky",
+    "flashcardsDesc": "20 kľúčových pojmov a definícií",
+    "tutor": "Sokratovský tútor",
+    "tutorDesc": "Pýtajte sa — dostanete nápovedu, nie odpoveď"
+  },
+  "quiz": {
+    "title": "Zábavný kvíz",
+    "question": "Otázka",
+    "of": "z",
+    "score": "Vaše skóre",
+    "correct": "Správne!",
+    "wrong": "Nie celkom!",
+    "next": "Ďalšia otázka",
+    "finish": "Zobraziť výsledky",
+    "restart": "Skúsiť znova",
+    "retryWrong": "Zopakovať chybné",
+    "explanation": "Vysvetlenie"
+  },
+  "flashcards": {
+    "title": "Kartičky",
+    "flip": "Kliknite pre otočenie",
+    "front": "Predná strana",
+    "back": "Zadná strana",
+    "swipeHint": "Potiahnite alebo použite šípky",
+    "card": "Kartička",
+    "of": "z",
+    "prev": "Predchádzajúca",
+    "next": "Ďalšia",
+    "export": "Exportovať do CSV"
+  },
+  "notes": {
+    "title": "Inteligentné študijné poznámky",
+    "description": "AI-generované poznámky z vášho dokumentu",
+    "copy": "Kopírovať",
+    "copied": "Skopírované!",
+    "regenerate": "Regenerovať"
+  },
+  "tutor": {
+    "title": "Sokratovský tútor",
+    "placeholder": "Opýtajte sa niečo o dokumente...",
+    "send": "Odoslať",
+    "thinking": "Premýšľam..."
+  },
+  "common": {
+    "generate": "Generovať",
+    "generating": "Generujem...",
+    "loading": "Načítavam...",
+    "error": "Niečo sa pokazilo. Skúste to znova.",
+    "back": "Späť"
+  }
+}
